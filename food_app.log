@@ -1,0 +1,16 @@
+Nov 28, 2026 11:41:39 AM smartfood.FoodService loadSampleData
+INFO: Sample data loaded
+Nov 28, 2026 11:41:39 AM smartfood.LogListener onFoodEvent
+INFO: Event: REMINDER -> Spinach
+Nov 28, 2026 11:41:39 AM smartfood.LogListener onFoodEvent
+INFO: Event: REMINDER -> Tomato
+Nov 28, 2026 11:41:39 AM smartfood.LogListener onFoodEvent
+INFO: Event: REMINDER -> Banana
+Nov 28, 2026 11:41:39 AM smartfood.LogListener onFoodEvent
+INFO: Event: REMINDER -> Onion
+Nov 28, 2026 11:41:39 AM smartfood.LogListener onFoodEvent
+INFO: Event: REMINDER -> Potato
+Nov 28, 2026 11:41:39 AM smartfood.LogListener onFoodEvent
+INFO: Event: REMINDER -> Carrot
+Nov 28, 2026 11:41:39 AM smartfood.LogListener onFoodEvent
+INFO: Event: REMINDER -> Grapes

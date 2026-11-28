@@ -1,0 +1,18 @@
+# Compiled files
+out/
+*.class
+
+# App runtime data (created when you run the app)
+food_data.txt
+shopping_list.txt
+food_app.log*
+food_report_*.txt
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+bin/
